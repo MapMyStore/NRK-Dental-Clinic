@@ -8,16 +8,6 @@
       <!-- Favicon -->
   <link rel="icon" type="image/png" href="./Assets/img/nrk_logo.png">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-W7L0BWX7JE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-W7L0BWX7JE');
-</script>
-
    <!-- ===== SERVICES PAGE SEO ===== -->
 <title>NRK Multispeciality Dental Care Salem | Appointment Booking</title>
 
@@ -1045,8 +1035,12 @@
 
   // Function to send data to Google Sheets
   async function sendToGoogleSheet(data) {
-    // Replace with your Google Apps Script deployment URL
-    const scriptURL = 'https://script.google.com/a/macros/mapmystore.com/s/AKfycbx7Zg3nfLrBGjp5xlhmYbUG9EfHCGti5qqGM3cfRXMDrERWbcPQ5saDuDo2-y76QTDt/exec';
+    const scriptURL = '';
+
+    if (!scriptURL) {
+      console.warn('Google Apps Script URL is not configured');
+      return;
+    }
     
     try {
       const response = await fetch(scriptURL, {
